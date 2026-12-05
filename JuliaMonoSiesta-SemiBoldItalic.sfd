@@ -1,8 +1,8 @@
 SplineFontDB: 3.2
 FontName: JuliaMonoSiesta-SemiBoldItalic
-FullName: JuliaMonoSiesta SemiBoldItalic
-FamilyName: JuliaMonoSiesta SemiBold
-Weight: Demi
+FullName: JuliaMonoSiesta SemiBold Italic
+FamilyName: JuliaMonoSiesta
+Weight: SemiBold
 Copyright: Copyright 2020 - 2024 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)
 Version: 0.061; ttfautohint (v1.8.4)
 ItalicAngle: -9
@@ -339,15 +339,15 @@ ChainSub2: glyph "'ss12' Style Set 12 lookup 50 subtable" 0 0 0 4
 EndFPST
 ContextSub2: glyph "'ss10' Style Set 10 lookup 48 subtable" 0 0 0 1
  String: 1 r
- BString: 0
- FString: 0
+ BString: 0 
+ FString: 0 
  1
   SeqLookup: 0 "Single Substitution lookup 84"
 EndFPST
 ContextSub2: glyph "'ss09' Style Set 9 lookup 47 subtable" 0 0 0 1
  String: 1 f
- BString: 0
- FString: 0
+ BString: 0 
+ FString: 0 
  1
   SeqLookup: 0 "Single Substitution lookup 83"
 EndFPST
@@ -5441,26 +5441,26 @@ ShortTable: maxp 16
   5
   4
 EndShort
-LangName: 1033 "" "" "Italic" "0.061;corm;JuliaMono-SemiBoldItalic;featfreeze:zero,cv03,ss10,cv04" "" "Version 0.061; ttfautohint (v1.8.4)" "" "" "corm" "cormullion" "" "https://github.com/cormullion/juliamono" "https://github.com/cormullion" "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL" "https://scripts.sil.org/OFL" "" "JuliaMonoSiesta" "SemiBoldItalic"
+LangName: 1033 "" "" "SemiBold Italic"
 GaspTable: 1 65535 15 1
-OtfFeatName: 'ss20' 1033 "Julia splashtidy"
-OtfFeatName: 'ss18' 1033 "Math Script Ballpoint"
-OtfFeatName: 'ss17' 1033 "Braille as Octants"
-OtfFeatName: 'ss15' 1033 "Math Script Roundhand"
-OtfFeatName: 'ss14' 1033 "Join +AD0APQAA"
-OtfFeatName: 'ss13' 1033 "HTML Comment"
-OtfFeatName: 'ss12' 1033 "Equals join"
-OtfFeatName: 'ss11' 1033 "Thinner grave"
-OtfFeatName: 'ss10' 1033 "Alternate r"
-OtfFeatName: 'ss09' 1033 "Alternate f"
-OtfFeatName: 'ss08' 1033 "Distinct ligatures"
-OtfFeatName: 'ss07' 1033 "Smaller grave"
-OtfFeatName: 'ss06' 1033 "Simple a"
-OtfFeatName: 'ss05' 1033 "Lighter asterisk"
-OtfFeatName: 'ss04' 1033 "Alternative zero"
-OtfFeatName: 'ss03' 1033 "Alternative j"
-OtfFeatName: 'ss02' 1033 "Alternative @ sign"
 OtfFeatName: 'ss01' 1033 "Single Storey g"
+OtfFeatName: 'ss02' 1033 "Alternative @ sign"
+OtfFeatName: 'ss03' 1033 "Alternative j"
+OtfFeatName: 'ss04' 1033 "Alternative zero"
+OtfFeatName: 'ss05' 1033 "Lighter asterisk"
+OtfFeatName: 'ss06' 1033 "Simple a"
+OtfFeatName: 'ss07' 1033 "Smaller grave"
+OtfFeatName: 'ss08' 1033 "Distinct ligatures"
+OtfFeatName: 'ss09' 1033 "Alternate f"
+OtfFeatName: 'ss10' 1033 "Alternate r"
+OtfFeatName: 'ss11' 1033 "Thinner grave"
+OtfFeatName: 'ss12' 1033 "Equals join"
+OtfFeatName: 'ss13' 1033 "HTML Comment"
+OtfFeatName: 'ss14' 1033 "Join +AD0APQAA"
+OtfFeatName: 'ss15' 1033 "Math Script Roundhand"
+OtfFeatName: 'ss17' 1033 "Braille as Octants"
+OtfFeatName: 'ss18' 1033 "Math Script Ballpoint"
+OtfFeatName: 'ss20' 1033 "Julia splashtidy"
 Encoding: UnicodeFull
 UnicodeInterp: none
 NameList: AGL For New Fonts
@@ -122167,7 +122167,7 @@ StartChar: i
 Encoding: 105 105 795
 Width: 1200
 GlyphClass: 2
-Flags: WO
+Flags: W
 AnchorPoint: "Anchor-54" 600 787 basechar 0
 AnchorPoint: "Anchor-51" 756 1644 basechar 0
 AnchorPoint: "Anchor-50" 513 0 basechar 0

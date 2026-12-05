@@ -1,8 +1,8 @@
 SplineFontDB: 3.2
 FontName: JuliaMonoSiesta-SemiBold
 FullName: JuliaMonoSiesta SemiBold
-FamilyName: JuliaMonoSiesta SemiBold
-Weight: Demi
+FamilyName: JuliaMonoSiesta
+Weight: SemiBold
 Copyright: Copyright 2020 - 2025 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)
 Version: 0.061; ttfautohint (v1.8.4)
 ItalicAngle: 0
@@ -5550,34 +5550,33 @@ ShortTable: maxp 16
   5
   4
 EndShort
-LangName: 1033 "" "" "Regular" "0.061;corm;JuliaMono-SemiBold;featfreeze:zero,cv03,ss10,cv04" "" "Version 0.061; ttfautohint (v1.8.4)" "" "" "corm" "cormullion" "" "https://github.com/cormullion/juliamono" "https://github.com/cormullion" "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL" "https://scripts.sil.org/OFL" "" "JuliaMonoSiesta" "SemiBold"
+LangName: 1033
 GaspTable: 1 65535 15 1
-OtfFeatName: 'ss01' 1033 "Single Storey g"
-OtfFeatName: 'ss02' 1033 "Alternative @ sign"
-OtfFeatName: 'ss03' 1033 "Alternative J and j"
-OtfFeatName: 'ss04' 1033 "Alternative zero"
-OtfFeatName: 'ss05' 1033 "Lighter asterisk"
-OtfFeatName: 'ss06' 1033 "Simple a"
-OtfFeatName: 'ss07' 1033 "Smaller grave"
-OtfFeatName: 'ss08' 1033 "Distinct ligatures"
-OtfFeatName: 'ss09' 1033 "Alternate f"
-OtfFeatName: 'ss10' 1033 "Alternate r"
-OtfFeatName: 'ss11' 1033 "Thinner grave"
-OtfFeatName: 'ss12' 1033 "Equals join"
-OtfFeatName: 'ss13' 1033 "HTML Comment"
-OtfFeatName: 'ss14' 1033 "Join +AD0APQAA"
-OtfFeatName: 'ss15' 1033 "Math Script Roundhand"
-OtfFeatName: 'ss16' 1033 "smaller parens"
-OtfFeatName: 'ss17' 1033 "Braille as Octants"
-OtfFeatName: 'ss18' 1033 "Math Script Ballpoint"
 OtfFeatName: 'ss20' 1033 "Julia splashtidy"
+OtfFeatName: 'ss18' 1033 "Math Script Ballpoint"
+OtfFeatName: 'ss17' 1033 "Braille as Octants"
+OtfFeatName: 'ss16' 1033 "smaller parens"
+OtfFeatName: 'ss15' 1033 "Math Script Roundhand"
+OtfFeatName: 'ss14' 1033 "Join +AD0APQAA"
+OtfFeatName: 'ss13' 1033 "HTML Comment"
+OtfFeatName: 'ss12' 1033 "Equals join"
+OtfFeatName: 'ss11' 1033 "Thinner grave"
+OtfFeatName: 'ss10' 1033 "Alternate r"
+OtfFeatName: 'ss09' 1033 "Alternate f"
+OtfFeatName: 'ss08' 1033 "Distinct ligatures"
+OtfFeatName: 'ss07' 1033 "Smaller grave"
+OtfFeatName: 'ss06' 1033 "Simple a"
+OtfFeatName: 'ss05' 1033 "Lighter asterisk"
+OtfFeatName: 'ss04' 1033 "Alternative zero"
+OtfFeatName: 'ss03' 1033 "Alternative J and j"
+OtfFeatName: 'ss02' 1033 "Alternative @ sign"
+OtfFeatName: 'ss01' 1033 "Single Storey g"
 Encoding: UnicodeFull
 UnicodeInterp: none
 NameList: AGL For New Fonts
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 0 30 12
 AnchorClass2: "Anchor-0" "'mark' Mark Positioning lookup 0 subtable" "Anchor-1" "'mark' Mark Positioning lookup 0 subtable" "Anchor-2" "'mark' Mark Positioning lookup 1 subtable" "Anchor-3" "'mark' Mark Positioning lookup 1 subtable" "Anchor-4" "'mark' Mark Positioning lookup 2 subtable" "Anchor-5" "'mark' Mark Positioning lookup 3 subtable" "Anchor-6" "'mark' Mark Positioning lookup 4 subtable" "Anchor-7" "'mark' Mark Positioning lookup 5 subtable" "Anchor-8" "'mark' Mark Positioning lookup 6 subtable" "Anchor-9" "'mark' Mark Positioning lookup 7 subtable" "Anchor-10" "'mark' Mark Positioning lookup 8 subtable" "Anchor-11" "'mark' Mark Positioning lookup 9 subtable" "Anchor-12" "'mark' Mark Positioning lookup 10 subtable" "Anchor-13" "'mark' Mark Positioning lookup 11 subtable" "Anchor-14" "'mark' Mark Positioning lookup 11 subtable" "Anchor-15" "'mark' Mark Positioning lookup 12 subtable" "Anchor-16" "'mark' Mark Positioning lookup 12 subtable" "Anchor-17" "'mark' Mark Positioning lookup 13 subtable" "Anchor-18" "'mark' Mark Positioning lookup 14 subtable" "Anchor-19" "'mark' Mark Positioning lookup 15 subtable" "Anchor-20" "'mark' Mark Positioning lookup 16 subtable" "Anchor-21" "'mark' Mark Positioning lookup 17 subtable" "Anchor-22" "'mark' Mark Positioning lookup 18 subtable" "Anchor-23" "'mark' Mark Positioning lookup 18 subtable" "Anchor-24" "'mark' Mark Positioning lookup 19 subtable" "Anchor-25" "'mark' Mark Positioning lookup 20 subtable" "Anchor-26" "'mark' Mark Positioning lookup 20 subtable" "Anchor-27" "'mark' Mark Positioning lookup 21 subtable" "Anchor-28" "'mark' Mark Positioning lookup 21 subtable" "Anchor-29" "'mark' Mark Positioning lookup 22 subtable" "Anchor-30" "'mark' Mark Positioning lookup 23 subtable" "Anchor-31" "'mark' Mark Positioning lookup 24 subtable" "Anchor-32" "'mark' Mark Positioning lookup 25 subtable" "Anchor-33" "'mark' Mark Positioning lookup 26 subtable" "Anchor-34" "'mark' Mark Positioning lookup 27 subtable" "Anchor-35" "'mark' Mark Positioning lookup 28 subtable" "Anchor-36" "'mark' Mark Positioning lookup 29 subtable" "Anchor-37" "'mark' Mark Positioning lookup 30 subtable" "Anchor-38" "'mark' Mark Positioning lookup 30 subtable" "Anchor-39" "'mark' Mark Positioning lookup 31 subtable" "Anchor-40" "'mark' Mark Positioning lookup 31 subtable" "Anchor-41" "'mark' Mark Positioning lookup 32 subtable" "Anchor-42" "'mark' Mark Positioning lookup 33 subtable" "Anchor-43" "'mark' Mark Positioning lookup 34 subtable" "Anchor-44" "'mark' Mark Positioning lookup 35 subtable" "Anchor-45" "'mark' Mark Positioning lookup 36 subtable" "Anchor-46" "'mark' Mark Positioning lookup 37 subtable" "Anchor-47" "'mark' Mark Positioning lookup 38 subtable" "Anchor-48" "'mark' Mark Positioning lookup 39 subtable" "Anchor-49" "'mark' Mark Positioning lookup 39 subtable" "Anchor-50" "'mark' Mark Positioning lookup 40 subtable" "Anchor-51" "'mark' Mark Positioning lookup 41 subtable" "Anchor-52" "'mark' Mark Positioning lookup 42 subtable" "Anchor-53" "'mark' Mark Positioning lookup 43 subtable" "Anchor-54" "'mark' Mark Positioning lookup 44 subtable" "Anchor-55" "'mark' Mark Positioning lookup 44 subtable" "Anchor-56" "'mark' Mark Positioning lookup 45 subtable" "Anchor-57" "'mark' Mark Positioning lookup 46 subtable" "Anchor-58" "'mark' Mark Positioning lookup 47 subtable" "Anchor-59" "'mark' Mark Positioning lookup 48 subtable" "Anchor-60" "'mark' Mark Positioning lookup 49 subtable" "Anchor-61" "'mark' Mark Positioning lookup 50 subtable" "Anchor-62" "'mark' Mark Positioning lookup 51 subtable" "Anchor-63" "'mark' Mark Positioning lookup 52 subtable" "Anchor-64" "'mark' Mark Positioning lookup 53 subtable" "Anchor-65" "'mark' Mark Positioning lookup 54 subtable" "Anchor-66" "'mark' Mark Positioning lookup 55 subtable" "Anchor-67" "'mark' Mark Positioning lookup 55 subtable" "Anchor-68" "'mark' Mark Positioning lookup 56 subtable" "Anchor-69" "'mark' Mark Positioning lookup 56 subtable" "Anchor-70" "'mark' Mark Positioning lookup 57 subtable" "Anchor-71" "'mark' Mark Positioning lookup 58 subtable" "Anchor-72" "'mark' Mark Positioning lookup 59 subtable" "Anchor-73" "'mark' Mark Positioning lookup 60 subtable" "Anchor-74" "'mark' Mark Positioning lookup 61 subtable" "Anchor-75" "'mark' Mark Positioning lookup 62 subtable" "Anchor-76" "'mark' Mark Positioning lookup 63 subtable" "Anchor-77" "'mark' Mark Positioning lookup 63 subtable" "Anchor-78" "'mark' Mark Positioning lookup 64 subtable" "Anchor-79" "'mark' Mark Positioning lookup 65 subtable" "Anchor-80" "'mark' Mark Positioning lookup 66 subtable" "Anchor-81" "'mark' Mark Positioning lookup 67 subtable" "Anchor-82" "'mark' Mark Positioning lookup 68 subtable" "Anchor-83" "'mark' Mark Positioning lookup 68 subtable" "Anchor-84" "'mark' Mark Positioning lookup 69 subtable" "Anchor-85" "'mark' Mark Positioning lookup 70 subtable" "Anchor-86" "'mark' Mark Positioning lookup 70 subtable" "Anchor-87" "'mark' Mark Positioning lookup 71 subtable" "Anchor-88" "'mark' Mark Positioning lookup 72 subtable" "Anchor-89" "'mark' Mark Positioning lookup 73 subtable" "Anchor-90" "'mark' Mark Positioning lookup 73 subtable" "Anchor-91" "'mark' Mark Positioning lookup 74 subtable" "Anchor-92" "'mark' Mark Positioning lookup 74 subtable" "Anchor-93" "'mark' Mark Positioning lookup 75 subtable" "Anchor-94" "'mark' Mark Positioning lookup 76 subtable" "Anchor-95" "'mark' Mark Positioning lookup 77 subtable" "Anchor-96" "'mark' Mark Positioning lookup 78 subtable" "Anchor-97" "'mark' Mark Positioning lookup 79 subtable" "Anchor-98" "'abvm' Above Base Mark lookup 80 subtable" "Anchor-99" "'blwm' Below Base Mark lookup 81 subtable" "Anchor-100" "'mkmk' Mark to Mark lookup 82 subtable" "Anchor-101" "'mkmk' Mark to Mark lookup 83 subtable" "Anchor-102" "'mkmk' Mark to Mark lookup 84 subtable" "Anchor-103" "'mkmk' Mark to Mark lookup 85 subtable" "Anchor-104" "'mkmk' Mark to Mark lookup 86 subtable" "Anchor-105" "'mkmk' Mark to Mark lookup 87 subtable" "Anchor-106" "'mkmk' Mark to Mark lookup 88 subtable" "Anchor-107" "'mkmk' Mark to Mark lookup 89 subtable" "Anchor-108" "'mkmk' Mark to Mark lookup 90 subtable" "Anchor-109" "'mkmk' Mark to Mark lookup 91 subtable" "Anchor-110" "'mkmk' Mark to Mark lookup 92 subtable" "Anchor-111" "'mkmk' Mark to Mark lookup 93 subtable" "Anchor-112" "'mkmk' Mark to Mark lookup 94 subtable" "Anchor-113" "'mkmk' Mark to Mark lookup 95 subtable" "Anchor-114" "'mkmk' Mark to Mark lookup 96 subtable" "Anchor-115" "'mkmk' Mark to Mark lookup 97 subtable" "Anchor-116" "'mkmk' Mark to Mark lookup 98 subtable" "Anchor-117" "'mkmk' Mark to Mark lookup 99 subtable"
 BeginChars: 1115235 12190
 
@@ -174044,7 +174043,7 @@ StartChar: w
 Encoding: 119 119 1202
 Width: 1200
 GlyphClass: 2
-Flags: WO
+Flags: W
 TtInstrs:
 NPUSHB
  37
