@@ -22,7 +22,7 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1757434441
-ModificationTime: 1796530113
+ModificationTime: 1796534750
 PfmFamily: 17
 TTFWeight: 700
 TTFWidth: 5
@@ -456,15 +456,15 @@ ChainSub2: glyph "'ss12' Style Set 12 lookup 51 subtable" 0 0 0 4
 EndFPST
 ContextSub2: glyph "'ss10' Style Set 10 lookup 49 subtable" 0 0 0 1
  String: 1 r
- BString: 0
- FString: 0
+ BString: 0 
+ FString: 0 
  1
   SeqLookup: 0 "Single Substitution lookup 84"
 EndFPST
 ContextSub2: glyph "'ss09' Style Set 9 lookup 48 subtable" 0 0 0 1
  String: 1 f
- BString: 0
- FString: 0
+ BString: 0 
+ FString: 0 
  1
   SeqLookup: 0 "Single Substitution lookup 83"
 EndFPST
@@ -5552,25 +5552,25 @@ ShortTable: maxp 16
 EndShort
 LangName: 1033 "" "" "" "0.061;corm;JuliaMono-Bold;featfreeze:zero,cv03,ss10,cv04" "" "Version 0.061; ttfautohint (v1.8.4)" "" "" "corm" "cormullion" "" "https://github.com/cormullion/juliamono" "https://github.com/cormullion" "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL" "https://scripts.sil.org/OFL" "" "JuliaMonoSiesta" "Bold"
 GaspTable: 1 65535 15 1
-OtfFeatName: 'ss20' 1033 "Julia splashtidy"
-OtfFeatName: 'ss18' 1033 "Math Script Ballpoint"
-OtfFeatName: 'ss17' 1033 "Braille as Octants"
-OtfFeatName: 'ss16' 1033 "smaller parens"
-OtfFeatName: 'ss15' 1033 "Math Script Roundhand"
-OtfFeatName: 'ss14' 1033 "Join +AD0APQAA"
-OtfFeatName: 'ss13' 1033 "HTML Comment"
-OtfFeatName: 'ss12' 1033 "Equals join"
-OtfFeatName: 'ss11' 1033 "Thinner grave"
-OtfFeatName: 'ss10' 1033 "Alternate r"
-OtfFeatName: 'ss09' 1033 "Alternate f"
-OtfFeatName: 'ss08' 1033 "Distinct ligatures"
-OtfFeatName: 'ss07' 1033 "Smaller grave"
-OtfFeatName: 'ss06' 1033 "Simple a"
-OtfFeatName: 'ss05' 1033 "Lighter asterisk"
-OtfFeatName: 'ss04' 1033 "Alternative zero"
-OtfFeatName: 'ss03' 1033 "Alternative J and j"
-OtfFeatName: 'ss02' 1033 "Alternative @ sign"
 OtfFeatName: 'ss01' 1033 "Single Storey g"
+OtfFeatName: 'ss02' 1033 "Alternative @ sign"
+OtfFeatName: 'ss03' 1033 "Alternative J and j"
+OtfFeatName: 'ss04' 1033 "Alternative zero"
+OtfFeatName: 'ss05' 1033 "Lighter asterisk"
+OtfFeatName: 'ss06' 1033 "Simple a"
+OtfFeatName: 'ss07' 1033 "Smaller grave"
+OtfFeatName: 'ss08' 1033 "Distinct ligatures"
+OtfFeatName: 'ss09' 1033 "Alternate f"
+OtfFeatName: 'ss10' 1033 "Alternate r"
+OtfFeatName: 'ss11' 1033 "Thinner grave"
+OtfFeatName: 'ss12' 1033 "Equals join"
+OtfFeatName: 'ss13' 1033 "HTML Comment"
+OtfFeatName: 'ss14' 1033 "Join +AD0APQAA"
+OtfFeatName: 'ss15' 1033 "Math Script Roundhand"
+OtfFeatName: 'ss16' 1033 "smaller parens"
+OtfFeatName: 'ss17' 1033 "Braille as Octants"
+OtfFeatName: 'ss18' 1033 "Math Script Ballpoint"
+OtfFeatName: 'ss20' 1033 "Julia splashtidy"
 Encoding: UnicodeFull
 UnicodeInterp: none
 NameList: AGL For New Fonts
@@ -64769,7 +64769,7 @@ StartChar: a
 Encoding: 97 97 549
 Width: 1200
 GlyphClass: 2
-Flags: W
+Flags: WO
 TtInstrs:
 NPUSHB
  14
@@ -64908,16 +64908,16 @@ SplineSet
  777 763 777 763 758 808.5 c 128,-1,10
  739 854 739 854 693 886 c 128,-1,11
  647 918 647 918 570 918 c 0,12,13
- 495 918 495 918 426.5 887.5 c 128,-1,14
- 358 857 358 857 291 806 c 1,15,-1
- 171 958 l 1,16,17
- 263 1035 263 1035 361.5 1074.5 c 128,-1,18
+ 495 918 495 918 388.5 911.5 c 128,-1,14
+ 282 905 282 905 215 854 c 1,15,-1
+ 114 988 l 1,16,17
+ 206 1065 206 1065 333 1089.5 c 128,-1,18
  460 1114 460 1114 596 1114 c 0,19,20
  824 1114 824 1114 921.5 1005 c 128,-1,21
  1019 896 1019 896 1019 704 c 2,22,-1
  1019 316 l 2,23,24
  1019 190 1019 190 1039 0 c 1,25,-1
- 821 0 l 5,26,27
+ 821 0 l 1,26,27
  815 67 815 67 809 134 c 1,28,29
  721 -20 721 -20 462 -20 c 0,30,0
  348 -20 348 -20 268.5 23 c 128,-1,1
@@ -155081,7 +155081,7 @@ StartChar: t
 Encoding: 116 116 1077
 Width: 1200
 GlyphClass: 2
-Flags: WO
+Flags: W
 AnchorPoint: "Anchor-65" 1093 1450 basechar 0
 AnchorPoint: "Anchor-63" 1002 1100 basechar 0
 AnchorPoint: "Anchor-59" 607 719 basechar 0
