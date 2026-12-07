@@ -22,7 +22,7 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1757434441
-ModificationTime: 1796599199
+ModificationTime: 1796677516
 PfmFamily: 17
 TTFWeight: 700
 TTFWidth: 5
@@ -457,15 +457,15 @@ ChainSub2: glyph "'ss12' Style Set 12 lookup 51 subtable" 0 0 0 4
 EndFPST
 ContextSub2: glyph "'ss10' Style Set 10 lookup 49 subtable" 0 0 0 1
  String: 1 r
- BString: 0
- FString: 0
+ BString: 0 
+ FString: 0 
  1
   SeqLookup: 0 "Single Substitution lookup 84"
 EndFPST
 ContextSub2: glyph "'ss09' Style Set 9 lookup 48 subtable" 0 0 0 1
  String: 1 f
- BString: 0
- FString: 0
+ BString: 0 
+ FString: 0 
  1
   SeqLookup: 0 "Single Substitution lookup 83"
 EndFPST
@@ -5553,25 +5553,25 @@ ShortTable: maxp 16
 EndShort
 LangName: 1033 "" "" "" "0.061;corm;JuliaMono-Bold;featfreeze:zero,cv03,ss10,cv04" "" "Version 0.061; ttfautohint (v1.8.4)" "" "" "corm" "cormullion" "" "https://github.com/cormullion/juliamono" "https://github.com/cormullion" "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL" "https://scripts.sil.org/OFL" "" "JuliaMonoSiesta" "Bold"
 GaspTable: 1 65535 15 1
-OtfFeatName: 'ss20' 1033 "Julia splashtidy"
-OtfFeatName: 'ss18' 1033 "Math Script Ballpoint"
-OtfFeatName: 'ss17' 1033 "Braille as Octants"
-OtfFeatName: 'ss16' 1033 "smaller parens"
-OtfFeatName: 'ss15' 1033 "Math Script Roundhand"
-OtfFeatName: 'ss14' 1033 "Join +AD0APQAA"
-OtfFeatName: 'ss13' 1033 "HTML Comment"
-OtfFeatName: 'ss12' 1033 "Equals join"
-OtfFeatName: 'ss11' 1033 "Thinner grave"
-OtfFeatName: 'ss10' 1033 "Alternate r"
-OtfFeatName: 'ss09' 1033 "Alternate f"
-OtfFeatName: 'ss08' 1033 "Distinct ligatures"
-OtfFeatName: 'ss07' 1033 "Smaller grave"
-OtfFeatName: 'ss06' 1033 "Simple a"
-OtfFeatName: 'ss05' 1033 "Lighter asterisk"
-OtfFeatName: 'ss04' 1033 "Alternative zero"
-OtfFeatName: 'ss03' 1033 "Alternative J and j"
-OtfFeatName: 'ss02' 1033 "Alternative @ sign"
 OtfFeatName: 'ss01' 1033 "Single Storey g"
+OtfFeatName: 'ss02' 1033 "Alternative @ sign"
+OtfFeatName: 'ss03' 1033 "Alternative J and j"
+OtfFeatName: 'ss04' 1033 "Alternative zero"
+OtfFeatName: 'ss05' 1033 "Lighter asterisk"
+OtfFeatName: 'ss06' 1033 "Simple a"
+OtfFeatName: 'ss07' 1033 "Smaller grave"
+OtfFeatName: 'ss08' 1033 "Distinct ligatures"
+OtfFeatName: 'ss09' 1033 "Alternate f"
+OtfFeatName: 'ss10' 1033 "Alternate r"
+OtfFeatName: 'ss11' 1033 "Thinner grave"
+OtfFeatName: 'ss12' 1033 "Equals join"
+OtfFeatName: 'ss13' 1033 "HTML Comment"
+OtfFeatName: 'ss14' 1033 "Join +AD0APQAA"
+OtfFeatName: 'ss15' 1033 "Math Script Roundhand"
+OtfFeatName: 'ss16' 1033 "smaller parens"
+OtfFeatName: 'ss17' 1033 "Braille as Octants"
+OtfFeatName: 'ss18' 1033 "Math Script Ballpoint"
+OtfFeatName: 'ss20' 1033 "Julia splashtidy"
 Encoding: UnicodeFull
 UnicodeInterp: none
 NameList: AGL For New Fonts
@@ -11209,7 +11209,7 @@ StartChar: a
 Encoding: 97 97 68
 Width: 1200
 GlyphClass: 2
-Flags: W
+Flags: WO
 AnchorPoint: "Anchor-61" 920 0 basechar 0
 AnchorPoint: "Anchor-59" 574 547 basechar 0
 AnchorPoint: "Anchor-55" 594 1102 basechar 0
@@ -11250,7 +11250,7 @@ SplineSet
  444 160 444 160 525 160 c 0,49,37
  652 160 652 160 713.5 249 c 128,-1,38
 EndSplineSet
-Validated: 524321
+Validated: 33
 Substitution2: "Single Substitution lookup 72 subtable" ordfeminine
 Substitution2: "'ss06' Style Set 6 lookup 45 subtable" a.alternate
 Substitution2: "'smcp' Lowercase to Small Capitals lookup 29 subtable" a.sc
@@ -11705,7 +11705,7 @@ StartChar: e
 Encoding: 101 101 72
 Width: 1200
 GlyphClass: 2
-Flags: W
+Flags: WO
 AnchorPoint: "Anchor-61" 754 28 basechar 0
 AnchorPoint: "Anchor-59" 600 549 basechar 0
 AnchorPoint: "Anchor-55" 580 1122 basechar 0
@@ -11726,8 +11726,8 @@ SplineSet
  521 184 521 184 650 184 c 0,14,15
  744 184 744 184 857 215.5 c 128,-1,16
  970 247 970 247 1007 281 c 1,17,-1
- 1021 78 l 1,18,19
- 982 47 982 47 928 31 c 128,-1,20
+ 1024 105 l 1,18,19
+ 985 74 985 74 929.5 44.5 c 128,-1,20
  874 15 874 15 792.5 -2.5 c 128,-1,21
  711 -20 711 -20 634 -20 c 0,22,0
  505 -20 505 -20 388 44.5 c 128,-1,1
@@ -11740,7 +11740,6 @@ SplineSet
  854 668 l 1,31,23
  854 743 854 743 824 802.5 c 128,-1,24
 EndSplineSet
-Validated: 1
 Substitution2: "'smcp' Lowercase to Small Capitals lookup 29 subtable" e.sc
 Substitution2: "'sinf' Scientific Inferiors lookup 16 subtable" uni2091
 Substitution2: "'subs' Subscript lookup 15 subtable" uni2091
@@ -12653,7 +12652,7 @@ SplineSet
  916 1308 916 1308 829 1308 c 0,32,21
  744 1308 744 1308 707.5 1344.5 c 128,-1,22
 EndSplineSet
-Validated: 1048577
+Validated: 1
 Substitution2: "Single Substitution lookup 69 subtable" uni0237
 Substitution2: "'ss03' Style Set 3 lookup 42 subtable" j.alt
 Substitution2: "'smcp' Lowercase to Small Capitals lookup 29 subtable" j.sc
@@ -13558,7 +13557,7 @@ StartChar: r
 Encoding: 114 114 85
 Width: 1200
 GlyphClass: 2
-Flags: WO
+Flags: W
 AnchorPoint: "Anchor-59" 601 562 basechar 0
 AnchorPoint: "Anchor-55" 618 1104 basechar 0
 AnchorPoint: "Anchor-54" 612 0 basechar 0
@@ -18090,7 +18089,7 @@ SplineSet
  144 1651 l 1,18,-1
  454 2009 l 1,12,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: Atilde
@@ -45089,7 +45088,7 @@ SplineSet
  508 218 l 2,29,20
  639 218 639 218 718.5 276 c 128,-1,21
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni018B
@@ -52289,7 +52288,7 @@ SplineSet
  862 1176 l 1,44,-1
  644 1486 l 1,38,-1
 EndSplineSet
-Validated: 1048609
+Validated: 33
 MultipleSubs2: "'ccmp' Glyph Composition/Decomposition lookup 8 subtable" D zcaron
 EndChar
 
@@ -59383,7 +59382,7 @@ SplineSet
  650 0 l 1,42,-1
  867 1251 l 1,31,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 MultipleSubs2: "'ccmp' Glyph Composition/Decomposition lookup 8 subtable" D Z
 EndChar
 
@@ -59934,7 +59933,7 @@ SplineSet
  938 956 l 1,38,-1
  718 956 l 1,29,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 MultipleSubs2: "'ccmp' Glyph Composition/Decomposition lookup 8 subtable" d z
 EndChar
 
@@ -70255,7 +70254,7 @@ SplineSet
  801 107 801 107 865 107 c 256,57,46
  929 107 929 107 966.5 182.5 c 128,-1,47
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni0239
@@ -77250,7 +77249,7 @@ SplineSet
  261 0 l 1,11,-1
  261 172 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni026B
@@ -77625,7 +77624,7 @@ SplineSet
  822 -324 822 -324 754 -324 c 0,14,0
  336 -324 336 -324 336 18 c 2,1,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni026E
@@ -81640,7 +81639,7 @@ SplineSet
  145 1100 l 1,39,-1
  544 1100 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni028B
@@ -93034,7 +93033,7 @@ SplineSet
  811 -374 811 -374 748 -374 c 0,27,0
  711 -374 711 -374 670 -357.5 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni02F8
@@ -106437,7 +106436,7 @@ SplineSet
  790 -352 l 2,10,0
  681 -353 681 -353 616.5 -316 c 128,-1,1
 EndSplineSet
-Validated: 1048609
+Validated: 33
 EndChar
 
 StartChar: uni037B
@@ -124400,7 +124399,7 @@ SplineSet
  888 0 l 1,25,-1
  888 1450 l 1,22,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni042C
@@ -124578,7 +124577,7 @@ SplineSet
  837 -28 837 -28 568 -28 c 0,32,0
  389 -28 389 -28 278 57.5 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni042E
@@ -127437,7 +127436,7 @@ SplineSet
  902 0 l 1,27,-1
  902 1100 l 1,24,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni044C
@@ -129042,7 +129041,7 @@ SplineSet
  916 1308 916 1308 829 1308 c 0,32,21
  744 1308 744 1308 707.5 1344.5 c 128,-1,22
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni0459
@@ -131896,7 +131895,7 @@ SplineSet
  136 1303 l 1,68,-1
  446 1661 l 1,62,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni0470
@@ -132158,7 +132157,7 @@ SplineSet
  326 834 l 1,27,-1
  876 834 l 1,20,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni0473
@@ -132388,7 +132387,7 @@ SplineSet
  68 1466 l 1,19,-1
  304 1466 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni0475
@@ -132624,7 +132623,7 @@ SplineSet
  902 1564 l 1,27,-1
  522 1964 l 1,24,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni0477
@@ -132719,7 +132718,7 @@ SplineSet
  952 1214 l 1,25,-1
  572 1614 l 1,22,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni0478
@@ -138972,7 +138971,7 @@ SplineSet
  326 0 l 1,30,-1
  326 929 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni04A2
@@ -147368,7 +147367,7 @@ SplineSet
  326 834 l 1,27,-1
  876 834 l 1,20,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni04E9
@@ -147612,7 +147611,7 @@ SplineSet
  905 1564 905 1564 818 1564 c 0,51,40
  733 1564 733 1564 693.5 1602.5 c 128,-1,41
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni04EB
@@ -147758,7 +147757,7 @@ SplineSet
  955 1214 955 1214 868 1214 c 0,57,46
  783 1214 783 1214 743.5 1252.5 c 128,-1,47
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni04EC
@@ -147904,7 +147903,7 @@ SplineSet
  895 1568 895 1568 808 1568 c 0,56,45
  723 1568 723 1568 683.5 1606.5 c 128,-1,46
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni04ED
@@ -148052,7 +148051,7 @@ SplineSet
  955 1214 955 1214 868 1214 c 0,58,47
  783 1214 783 1214 743.5 1252.5 c 128,-1,48
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni04EE
@@ -149271,7 +149270,7 @@ SplineSet
  960 1696 960 1696 873 1696 c 0,49,38
  788 1696 788 1696 748.5 1734.5 c 128,-1,39
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni04F9
@@ -149406,7 +149405,7 @@ SplineSet
  899 1214 899 1214 812 1214 c 0,51,40
  727 1214 727 1214 687.5 1252.5 c 128,-1,41
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni04FA
@@ -181561,7 +181560,7 @@ SplineSet
  653 -371 653 -371 600 -371 c 256,46,35
  547 -371 547 -371 513.5 -337 c 128,-1,36
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni0620
@@ -308987,7 +308986,7 @@ SplineSet
  450 -456 l 1,12,-1
  358 -60 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni1C80
@@ -321125,7 +321124,7 @@ SplineSet
  722 1399 722 1399 599 1399 c 0,41,33
  510 1399 510 1399 459 1344 c 128,-1,34
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni1D45
@@ -321766,7 +321765,7 @@ SplineSet
  310 1072 l 1,67,60
  310 987 310 987 331 948.5 c 128,-1,61
 EndSplineSet
-Validated: 1048609
+Validated: 33
 EndChar
 
 StartChar: uni1D47
@@ -322241,7 +322240,7 @@ SplineSet
  452 1074 l 1,29,23
  461 1005 461 1005 500 966.5 c 128,-1,24
 EndSplineSet
-Validated: 1048609
+Validated: 33
 EndChar
 
 StartChar: uni1D4B
@@ -324839,7 +324838,7 @@ SplineSet
  770 680 770 680 610 680 c 256,27,20
  450 680 450 680 450 840 c 0,21,22
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni1D63
@@ -334244,7 +334243,7 @@ SplineSet
  701 -26 701 -26 590 -26 c 0,61,0
  383 -26 383 -26 257.5 54.5 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni1D94
@@ -334489,7 +334488,7 @@ SplineSet
  817 -26 817 -26 610 -26 c 0,61,0
  520 -26 520 -26 454.5 -14.5 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni1D95
@@ -336977,7 +336976,7 @@ SplineSet
  678 800 l 2,10,0
  596 800 596 800 550.5 856 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni1DA6
@@ -337003,7 +337002,7 @@ SplineSet
  351 810 l 1,11,-1
  351 925 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni1DA7
@@ -338431,7 +338430,7 @@ SplineSet
  565 625 l 1,33,-1
  565 740 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni1DB6
@@ -338928,7 +338927,7 @@ SplineSet
  677 794 677 794 594 794 c 0,34,0
  505 794 505 794 436.5 838 c 128,-1,1
 EndSplineSet
-Validated: 1048609
+Validated: 33
 EndChar
 
 StartChar: uni1DB8
@@ -448373,7 +448372,7 @@ SplineSet
  207 1392 l 1,3,-1
  207 1564 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni203F
@@ -452770,7 +452769,7 @@ SplineSet
  768 1643 768 1643 608 1643 c 256,27,20
  448 1643 448 1643 448 1803 c 0,21,22
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2074
@@ -472936,7 +472935,7 @@ SplineSet
  684 1144 684 1144 632 1144 c 256,34,19
  580 1144 580 1144 536 1170 c 128,-1,20
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni213A
@@ -533310,7 +533309,7 @@ SplineSet
  793 1122 793 1122 732 1122 c 0,33,6
  694 1122 694 1122 655 1138 c 128,-1,7
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni236C
@@ -533581,7 +533580,7 @@ SplineSet
  793 434 793 434 732 434 c 0,35,8
  694 434 694 434 655 450 c 128,-1,9
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni236E
@@ -578879,7 +578878,7 @@ SplineSet
  842 11 l 1,66,53
  927 132 927 132 979.5 274.5 c 128,-1,54
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni249D
@@ -580975,7 +580974,7 @@ SplineSet
  842 11 l 1,54,41
  927 132 927 132 979.5 274.5 c 128,-1,42
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni24A5
@@ -592597,7 +592596,7 @@ SplineSet
  698 703 698 703 602 703 c 256,58,51
  506 703 506 703 506 799 c 0,52,53
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni24D9
@@ -747614,7 +747613,7 @@ SplineSet
  1154 542 l 1,48,-1
  848 140 l 1,28,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2973
@@ -747870,7 +747869,7 @@ SplineSet
  1192 542 l 1,48,-1
  886 140 l 1,28,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2975
@@ -780000,7 +779999,7 @@ SplineSet
  780 1358 780 1358 717 1358 c 0,42,15
  680 1358 680 1358 639 1374.5 c 128,-1,16
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2AA0
@@ -780139,7 +780138,7 @@ SplineSet
  793 1383 793 1383 730 1383 c 0,42,15
  693 1383 693 1383 652 1399.5 c 128,-1,16
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2AA1
@@ -796813,7 +796812,7 @@ SplineSet
  873 941 873 941 906 941 c 0,52,27
  961 941 961 941 1016.5 910 c 128,-1,28
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2B42
@@ -797531,7 +797530,7 @@ SplineSet
  1152 542 l 1,48,-1
  846 140 l 1,28,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2B48
@@ -797830,7 +797829,7 @@ SplineSet
  48 542 l 1,48,-1
  48 560 l 1,28,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2B4A
@@ -798257,7 +798256,7 @@ SplineSet
  1152 542 l 1,48,-1
  846 140 l 1,28,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2B4D
@@ -833190,7 +833189,7 @@ SplineSet
  539 1103 l 1,7,-1
  537 1496 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2DEF
@@ -840343,7 +840342,7 @@ SplineSet
  801 376 801 376 738 376 c 0,55,28
  701 376 701 376 660 392.5 c 128,-1,29
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2E1C
@@ -842053,7 +842052,7 @@ SplineSet
  508 1196 508 1196 514 1217 c 0,34,0
  521 1243 521 1243 541 1269 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2E30
@@ -842138,7 +842137,7 @@ SplineSet
  563 444 563 444 602 444 c 0,27,16
  640 444 640 444 669 473.5 c 128,-1,17
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni2E31
@@ -870153,7 +870152,7 @@ SplineSet
  1132 -6 1132 -6 1084 -6 c 0,84,68
  1006 -6 1006 -6 970.5 33 c 128,-1,69
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni3389
@@ -967923,7 +967922,7 @@ SplineSet
  164 0 l 1,35,-1
  164 184 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uniAB66
@@ -1009710,7 +1009709,7 @@ SplineSet
  326 1375 l 1,20,-1
  326 1563 l 1,17,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uniFB4D
@@ -1010148,7 +1010147,7 @@ SplineSet
  653 -371 653 -371 600 -371 c 256,11,0
  547 -371 547 -371 513.5 -337 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uniFBB4
@@ -1010231,7 +1010230,7 @@ SplineSet
  795 246 795 246 742 246 c 256,23,12
  689 246 689 246 655.5 280 c 128,-1,13
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uniFBB5
@@ -1010315,7 +1010314,7 @@ SplineSet
  795 -310 795 -310 742 -310 c 256,23,12
  689 -310 689 -310 655.5 -276 c 128,-1,13
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uniFBB6
@@ -1010424,7 +1010423,7 @@ SplineSet
  747 56 747 56 706 56 c 0,35,24
  666 56 666 56 639 83.5 c 128,-1,25
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uniFBB7
@@ -1010533,7 +1010532,7 @@ SplineSet
  666 674 666 674 706 674 c 0,35,24
  747 674 747 674 774.5 646.5 c 128,-1,25
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uniFBB8
@@ -1010642,7 +1010641,7 @@ SplineSet
  747 -435 747 -435 706 -435 c 0,35,24
  666 -435 666 -435 639 -407.5 c 128,-1,25
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uniFBB9
@@ -1010751,7 +1010750,7 @@ SplineSet
  666 -80 666 -80 706 -80 c 0,35,24
  747 -80 747 -80 774.5 -107.5 c 128,-1,25
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uniFBBD
@@ -1010926,7 +1010925,7 @@ SplineSet
  652 -691 652 -691 599 -691 c 256,23,12
  546 -691 546 -691 512.5 -657 c 128,-1,13
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uniFD3E
@@ -1027861,7 +1027860,7 @@ SplineSet
  344 660 344 660 379 660 c 0,83,72
  413 660 413 660 439 685.5 c 128,-1,73
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: u10B3F
@@ -1028054,7 +1028053,7 @@ SplineSet
  901 428 901 428 867 428 c 0,83,72
  834 428 834 428 809 402.5 c 128,-1,73
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: u10C80
@@ -1417388,7 +1417387,7 @@ SplineSet
  711 426 l 1,26,-1
  711 567 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: u1F748
@@ -1524545,7 +1524544,7 @@ SplineSet
  234 -352 l 1,10,-1
  234 -186 l 1,0,-1
 EndSplineSet
-Validated: 1048609
+Validated: 33
 EndChar
 
 StartChar: u1FB00
@@ -1543413,7 +1543412,7 @@ SplineSet
  774 1638 774 1638 614 1638 c 256,27,20
  454 1638 454 1638 454 1798 c 0,21,22
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uF0023
@@ -1546776,7 +1546775,7 @@ SplineSet
  204 800 l 1,37,-1
  204 967 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uF004C
@@ -1548062,7 +1548061,7 @@ SplineSet
  668 800 l 2,10,0
  586 800 586 800 540.5 856 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uF0055
@@ -1548181,7 +1548180,7 @@ SplineSet
  778 790 778 790 728 790 c 0,41,0
  650 790 650 790 615.5 846 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uF0056
@@ -1548428,7 +1548427,7 @@ SplineSet
  205 1351 l 1,29,-1
  205 1518 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uF0059
@@ -1549194,7 +1549193,7 @@ SplineSet
  673 800 673 800 590 800 c 0,34,0
  501 800 501 800 432.5 844 c 128,-1,1
 EndSplineSet
-Validated: 1048609
+Validated: 33
 EndChar
 
 StartChar: uF0061
@@ -1552876,7 +1552875,7 @@ SplineSet
  774 1638 774 1638 614 1638 c 256,27,20
  454 1638 454 1638 454 1798 c 0,21,22
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uF008A
@@ -1556807,7 +1556806,7 @@ SplineSet
  770 680 770 680 610 680 c 256,27,20
  450 680 450 680 450 840 c 0,21,22
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uF00B6
@@ -1558574,7 +1558573,7 @@ SplineSet
  770 680 770 680 610 680 c 256,27,20
  450 680 450 680 450 840 c 0,21,22
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uF00C9
@@ -1560708,7 +1560707,7 @@ SplineSet
  204 -158 l 1,37,-1
  204 9 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uF00E4
@@ -1561994,7 +1561993,7 @@ SplineSet
  668 -158 l 2,10,0
  586 -158 586 -158 540.5 -102 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uF00ED
@@ -1562113,7 +1562112,7 @@ SplineSet
  742 -172 742 -172 692 -172 c 0,41,0
  614 -172 614 -172 579.5 -116 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uF00EE
@@ -1562400,7 +1562399,7 @@ SplineSet
  205 393 l 1,29,-1
  205 560 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uF00F1
@@ -1563201,7 +1563200,7 @@ SplineSet
  683 -166 683 -166 600 -166 c 0,34,0
  511 -166 511 -166 442.5 -122 c 128,-1,1
 EndSplineSet
-Validated: 1048609
+Validated: 33
 EndChar
 
 StartChar: uF00F9
@@ -1572432,7 +1572431,7 @@ SplineSet
  448 -24 448 -24 564 -24 c 0,41,33
  648 -24 648 -24 695.5 28 c 128,-1,34
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: a.superscript
@@ -1577079,7 +1577078,7 @@ SplineSet
  770 680 770 680 610 680 c 256,27,20
  450 680 450 680 450 840 c 0,21,22
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: i.superscript
@@ -1577182,7 +1577181,7 @@ SplineSet
  774 1638 774 1638 614 1638 c 256,27,20
  454 1638 454 1638 454 1798 c 0,21,22
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: i.loclTRK
@@ -1577636,7 +1577635,7 @@ SplineSet
  942 1290 942 1290 858 1290 c 256,31,20
  774 1290 774 1290 736 1328 c 128,-1,21
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: j.subscript
@@ -1578075,7 +1578074,7 @@ SplineSet
  824 1204 l 1,23,-1
  640 1204 l 1,20,-1
 EndSplineSet
-Validated: 1048609
+Validated: 33
 EndChar
 
 StartChar: k.subscript
@@ -1584226,7 +1584225,7 @@ SplineSet
  174 442 l 2,33,0
  203 559 203 559 286 574 c 1,1,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni0437.loclBGR
@@ -1589236,7 +1589235,7 @@ SplineSet
  204 -158 l 1,37,-1
  204 9 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: uni03A9.superscript
@@ -1589387,7 +1589386,7 @@ SplineSet
  204 800 l 1,37,-1
  204 967 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: alpha.subscript
@@ -1592032,7 +1592031,7 @@ SplineSet
  668 -158 l 2,10,0
  586 -158 586 -158 540.5 -102 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: iota.superscript
@@ -1592116,7 +1592115,7 @@ SplineSet
  668 800 l 2,10,0
  586 800 586 800 540.5 856 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: kappa.subscript
@@ -1592235,7 +1592234,7 @@ SplineSet
  742 -172 742 -172 692 -172 c 0,41,0
  614 -172 614 -172 579.5 -116 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: kappa.superscript
@@ -1592354,7 +1592353,7 @@ SplineSet
  778 790 778 790 728 790 c 0,41,0
  650 790 650 790 615.5 846 c 128,-1,1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: lambda.subscript
@@ -1592812,7 +1592811,7 @@ SplineSet
  205 393 l 1,29,-1
  205 560 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: nu.superscript
@@ -1592888,7 +1592887,7 @@ SplineSet
  205 1351 l 1,29,-1
  205 1518 l 1,0,-1
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: xi.subscript
@@ -1594287,7 +1594286,7 @@ SplineSet
  683 -166 683 -166 600 -166 c 0,34,0
  511 -166 511 -166 442.5 -122 c 128,-1,1
 EndSplineSet
-Validated: 1048609
+Validated: 33
 EndChar
 
 StartChar: upsilon.superscript
@@ -1594365,7 +1594364,7 @@ SplineSet
  673 800 673 800 590 800 c 0,34,0
  501 800 501 800 432.5 844 c 128,-1,1
 EndSplineSet
-Validated: 1048609
+Validated: 33
 EndChar
 
 StartChar: phi.subscript
@@ -1741564,7 +1741563,7 @@ SplineSet
  457 1390 457 1390 598 1390 c 0,11,0
  914 1390 914 1390 914 1096 c 1,1,-1
 EndSplineSet
-Validated: 1048609
+Validated: 33
 EndChar
 
 StartChar: isuperscript
@@ -1741667,7 +1741666,7 @@ SplineSet
  774 1638 774 1638 614 1638 c 256,27,20
  454 1638 454 1638 454 1798 c 0,21,22
 EndSplineSet
-Validated: 1048577
+Validated: 1
 EndChar
 
 StartChar: jsuperscript
